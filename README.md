@@ -11,7 +11,7 @@ This project is a Laravel backend API for managing Authors and Books.
 ## Setup Instructions
 
 1. Clone the repository
-git clone https://github.com/yourusername/book-author-management-system.git
+git clone https://github.com/prasad-software/laravel-book-author-crud
 
 2. Install dependencies
 composer install
